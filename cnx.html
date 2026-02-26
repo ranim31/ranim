@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+
+<body>
+    <form name = "connection " onsubmit="return test()"> <!--declaration du formulaire-->
+
+    <label for="login"> login </label> 
+    <input type="email" name="login" placeholder="SVP ENTREZ VOTRE MAIL !">  <!--champs login-->
+    <br>
+    <br> 
+    <label for="pwd"> password </label>
+    <input type="password" name="pwd" placeholder="ENTREZ VOTRE MOT DE PASSE ">
+    <br>
+    <br>
+    <input type="submit" value="se connecter">
+    <input type="reset" value="annuler">
+
+    </form>
+
+    <!--la partie du code JS -->
+    <script> 
+    /* tthabit kawnou chaine numerique contient ar9am*/
+    fonction is Number(ch) {
+        for (i=0;i<ch.length;i++) { 
+            if( !(ch[i]>='0' && ch[i]<='9')) {
+               return false ; 
+            }   
+        }
+        else return ch !=""
+    }
+    fonction test() { 
+       var login=connection login.value 
+       var pwp=connection.pwd.value 
+       var a ="@";
+       if ( login == " " || pwd == "0" ) { 
+       alert(verifiez  votre login et paswword);
+    retern false; 
+} 
+      if(!(isnumber(pwd) && pwd.length==8)) { 
+      alert(verifier le mdp est composé de 8 chiffre );
+      return false ; 
+    }
+    /*abda 9osli mil a (indexof) */
+    if (login.substring(login.indexof(a))!="@gmail.com"){  
+        alert("verifier votre adresse Email");
+        return false ; 
+    } 
+    var nomprenom= (login.substring(0,login.indexof(a)));
+      alert("bienvenie"+ nomprenom);  
+      return false ;   
+    } 
+ </script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form onsubmit="return verif()"> 
+
+      <h2>CONTACT</h2>
+      <label for="mail"> Email</label> 
+    <input type="mail" name="mail"  id = "mail"> 
+    
+    <label for="msg"> votre  message </label> 
+     <textarea name="msg" id = "msg"> </textarea>
+    
+    <input type ="submit" value ="envoyer">
+    <input type="reset" value = "reinisialiser">   <!--reinisialiser supprimer annuler = reset-->
+    
+    </form> 
+
+    <script>
+        fonction verif() {
+     var mail=document.getElementById(mail).value;
+     var msg=document.getElementById(msg).value;
+     if ( mail==" " || message==" "){
+        alert(" veuillez remplir les champs");
+        return false ;  
+     } 
+       alert (" envoyer avec succés ");
+       return true ; 
+    }
+      </script>
+</body>
+</html>
